@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColourLab</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    
+    <main class="contenedor">
+
+        <header >
+            <h1>ColourLab</h1>
+            <p>Una manera diferente de elegir tu color</p>
+        </header>
+
+        <section class="controles">
+
+                    <!-- ===Selector Cantidad Color=== -->
+
+            <label for="select-cantidad">Selecciona Cantidad de Colores:</label>
+            <select id="select-cantidad">                        
+                <option value="6" selected>6 colores</option>
+                <option value="8">8 colores</option>
+                <option value="9">9 colores</option>
+            </select>
+
+                    <!-- ===Selector Formato Color=== -->
+
+            <label for="select-formato">Selecciona Formato:</label>
+            <select id="select-formato">                          
+                <option value="RGBA" selected>RGBA</option>
+                <option value="HSL">HSL</option>
+            </select>
+
+            <button class="btn-generar">GENERAR PALETA</button>
+        </section>
+
+        <section class="paleta-colores"> 
+            <ul class="lista-colores">
+                <li>Color 1
+                    <p class="codigo-color">Codigo</p>
+                    <button class="btn-copiar">Copiar Codigo</button>
+                    <button class="btn-bloquear">Bloquear</button>
+                    
+                </li>
+                <li>Color 2
+                    <p class="codigo-color">Codigo</p>
+                    <button class="btn-copiar">Copiar Codigo</button>
+                    <button class="btn-bloquear">Bloquear</button>
+                    
+                </li>
+                <li>Color 3
+                    <p class="codigo-color">Codigo</p>
+                    <button class="btn-copiar">Copiar Codigo</button>
+                    <button class="btn-bloquear">Bloquear</button>
+                    
+                </li>
+                <li>Color 4
+                    <p class="codigo-color">Codigo</p>
+                    <button class="btn-copiar">Copiar Codigo</button>
+                    <button class="btn-bloquear">Bloquear</button>
+                    
+                </li>
+                <li>Color 5
+                    <p class="codigo-color">Codigo</p>
+                    <button class="btn-copiar">Copiar Codigo</button>
+                    <button class="btn-bloquear">Bloquear</button>
+                    
+                </li>
+                <li>Color 6
+                    <p class="codigo-color">Codigo</p>
+                    <button class="btn-copiar">Copiar Codigo</button>
+                    <button class="btn-bloquear">Bloquear</button>
+                    
+                </li>
+            </ul>
+
+
+        </section>
+
+    </main>
+
+    <script src="./script.js"></script>
+
+    <footer>
+        <p>Paleta de colores</p>
+        <p>Proyecto Integrador n°1 -- FULL STACK HENRY</p>
+        <p>© 2026 - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+
+
+</html>

@@ -5,7 +5,7 @@
 
 ### FUNCIONALIDADES:
     - Al hacer click en el boton Aleatorio, la paleta actualizara los colores mostrados.
-    - En el selector se puede elegir ver el codigo RGB o HSL y copiarlos.
+    - En el selector se puede elegir ver el codigo RGBA o HSL y copiarlos.
     - En el selector de cantidad de colores se puede elgir 6/8/9 colores.
 
 ### TECNOLOGIAS UTILIZADAS:
