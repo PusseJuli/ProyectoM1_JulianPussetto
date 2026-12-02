@@ -1,6 +1,16 @@
 ## MEJORAS POSIBLES
 
 ### DETALLA DEBAJO QUE SE PUEDE MEJORAR:
-    -La primera vez que se inicia la pagina el boton puede ser GENERAR PALETA, luego puede ser REGENERAR PALETA.
-    - cuando el mouse pase sobre el h1 y p lo recorra una linea progresiva
+    
+#### JS:    
+-La primera vez que se inicia la pagina el boton puede ser GENERAR PALETA, luego puede ser REGENERAR PALETA.
+- Linea dinamica cuando paso el mouse por el titulo
+#### CSS:
+    - Cuando el mouse pase sobre el h1 y p lo recorra una linea progresiva
+    - El titulo sea una paleta multicolor
+    - Mejorar el Select-Option
+#### HTML
+    -Accesibilidad de selectores.
+
+
     
