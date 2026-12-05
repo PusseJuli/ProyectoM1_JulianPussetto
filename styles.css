@@ -96,7 +96,7 @@ h1{ /*====== COLORLAB ======*/
 /*===== DIV 2:CONTIENE LAS LABELS Y LOS SELECTS =====*/
 .sub-controles{
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     gap: 1rem;
 }
 

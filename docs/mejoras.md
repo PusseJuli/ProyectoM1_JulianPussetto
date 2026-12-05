@@ -8,7 +8,8 @@
 #### CSS:
     - Cuando el mouse pase sobre el h1 y p lo recorra una linea progresiva
     - El titulo sea una paleta multicolor
-    - Mejorar el Select-Option
+    - Mejorar el Select-Option.
+    -Poner "By ColorFly" en el titulo.
 #### HTML
     -Accesibilidad de selectores.
 
