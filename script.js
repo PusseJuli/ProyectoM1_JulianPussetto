@@ -10,5 +10,14 @@ const cantColores = document.querySelector(".lista-colores");
 
 btnGeneracion.addEventListener("click" , function(){
 
-console.log("Evento Click ok");
+    // console.log("Evento Click ok");
+    // console.log(controlFormato.value);
+    // console.log(controlColores.value);
+    const cantidadSeleccionada = Number(controlColores.value); 
+    const formatoSeleccionado = controlFormato.value;
+        console.log(cantidadSeleccionada);
+    console.log(formatoSeleccionado);
+
+
 });
+
