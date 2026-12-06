@@ -11,7 +11,7 @@ const textoCodigoColor = document.querySelectorAll (".codigo-color");
 const btnCopiar = document.querySelectorAll(".btn-copiar");
 const btnBloquear = document.querySelector(".btn-bloquear");
 
- 
+console.log("cantidad de Listas " + cantColorItem.length);
 /* ==========================================================================================================
    ==========================================================================================================
    
@@ -62,16 +62,18 @@ generarColores();
 
 
 function sincronizarTarjetas(){
-    let j = cantColorItem.length;
-    
-    // console.log(Number(controlColores.value))
+    let j = document.querySelectorAll(".color-item").length;
     while(j < Number(controlColores.value)){
-        
+        crearTarjeta();
         j++;
-
     }
-    // console.log(j);
-    crearTarjeta();
+
+    while (j > Number(controlColores.value)){
+
+        const ultimaLi = listaColores.lastElementChild;
+        ultimaLi.remove();
+        j--;
+    }
 }
 
     function crearTarjeta(){
@@ -93,10 +95,6 @@ function sincronizarTarjetas(){
 
         lista.append(parrafo, botonCopiar,botonBloquear);
         listaColores.appendChild(lista);
-        
-        
-
-        
     }
 
     
