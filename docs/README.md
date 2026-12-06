@@ -17,3 +17,4 @@
 Documentación de la decisión técnica:
 - Decisión: iniciar ColorLab con una paleta de seis colores.
 - Justificación: mostrar una paleta desde el primer momento, sin que el usuario tenga que interactuar con los controles.
+. Uso del Join.
