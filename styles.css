@@ -109,6 +109,7 @@ select {
     /* font-family: "BBH Bogle", sans-serif;*/
     font-style: italic;
 
+
 }
 
 /*===== BOTON GENERAR PALETA =====*/
@@ -118,18 +119,8 @@ select {
     text-align: center;
     padding: 0.5rem;
     border-radius: 20px;
-
-
-
-
-
-
-
-
-
-
-
-
+    
+}
 
 li{
     display: flex;

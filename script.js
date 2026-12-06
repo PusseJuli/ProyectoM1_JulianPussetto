@@ -5,8 +5,6 @@ const controlFormato = document.getElementById ("select-formato");
 const btnGeneracion = document.querySelector(".btn-generar");
 const cantColores = document.querySelector(".lista-colores");
 
-
-
 function generarRGBA(){
 
     const coloresRGBA = [];
@@ -14,25 +12,29 @@ function generarRGBA(){
     const numeroAleatorio = Math.floor(Math.random() * 256);
     coloresRGBA.push(numeroAleatorio);
     
-}
-coloresRGBA.push(Math.random());
-console.log(coloresRGBA);
-return coloresRGBA;
-}
-
-function generarRGBA(){
-
-    const coloresRGBA = [];
-    for (let i = 0; i < 3; i++) {
-    const numeroAleatorio = Math.floor(Math.random() * 256);
-    coloresRGBA.push(numeroAleatorio);
+    }
+    coloresRGBA.push(Math.random());
     
+    return ("rgba(" + coloresRGBA.join(",") + ")");
 }
-coloresRGBA.push(Math.random());
-return coloresRGBA;
+    console.log(generarRGBA());
+
+function generarHSL(){
+
+    const coloresHSL = [];
+    coloresHSL.push (Math.floor(Math.random() * 360));
+
+    for ( let i=0; i<2; i ++){
+    const numeroAleatorio = Math.floor(Math.random() *101);
+    coloresHSL.push(numeroAleatorio + "%");
+    }
+    return ("hsl(" + coloresHSL.join(",") + ")");
 }
-const color = generarRGBA();
-document.body.style.background = "rgba(" + color.join(",") + ")";
+
+
+console.log(generarHSL());
+
+
 
 
 
