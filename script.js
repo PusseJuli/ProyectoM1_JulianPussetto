@@ -1,9 +1,16 @@
+
+
 console.log ("La pagina Funciona");
 
 const controlColores = document.getElementById("select-cantidad");
 const controlFormato = document.getElementById ("select-formato");
 const btnGeneracion = document.querySelector(".btn-generar");
-const cantColores = document.querySelector(".lista-colores");
+const listaColores = document.querySelector(".lista-colores");
+const cantColorItem = document.querySelectorAll(".color-item");
+const textoCodigoColor = document.querySelectorAll (".codigo-color");
+const btnCopiar = document.querySelectorAll(".btn-copiar");
+const btnBloquear = document.querySelector(".btn-bloquear");
+
  
 /* ==========================================================================================================
    ==========================================================================================================
@@ -47,13 +54,66 @@ function generarColores(){
         const color = formatoSeleccionado === "HSL" ? generarHSL() : generarRGBA ();
         codigoColor.push(color);
     }
-    console.log(codigoColor);
+    
+    // console.log(codigoColor);
     return codigoColor;
 }
 generarColores();
 
-    // console.log(generarColores());
 
+function sincronizarTarjetas(){
+    let j = cantColorItem.length;
+    
+    // console.log(Number(controlColores.value))
+    while(j < Number(controlColores.value)){
+        
+        j++;
+
+    }
+    // console.log(j);
+    crearTarjeta();
+}
+
+    function crearTarjeta(){
+        
+        const lista = document.createElement("li");
+        const parrafo = document.createElement("p");
+        const botonCopiar = document.createElement("button");
+        const botonBloquear = document.createElement("button");
+        
+        lista.classList.add("color-item");
+        parrafo.classList.add("codigo-color");
+        botonCopiar.classList.add("btn-copiar");
+        botonBloquear.classList.add("btn-bloquear");
+        
+        lista.textContent = "Codigo 7";
+        botonCopiar.textContent = "Copiar Codigo";
+        parrafo.textContent = "Codigo";
+        botonBloquear.textContent = "Bloquear";
+
+        lista.append(parrafo, botonCopiar,botonBloquear);
+        listaColores.appendChild(lista);
+        
+        
+
+        
+    }
+
+    
+//    crearTarjeta();
+   sincronizarTarjetas();
+    
+    
+    
+    
+    
+    
+    
+    
+// console.log(contadorPaletas.length);
+    
+// generarColores();
+// sincronizarTarjetas();
 
 /* ==========================================================================================================
    ==========================================================================================================
@@ -64,6 +124,8 @@ generarColores();
    ==========================================================================================================*/
 
 btnGeneracion.addEventListener("click", generarColores);
+btnGeneracion.addEventListener("click", sincronizarTarjetas);
+// console.log(codigoColor.length);
 
 
 

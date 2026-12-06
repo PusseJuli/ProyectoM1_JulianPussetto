@@ -122,12 +122,13 @@ select {
     
 }
 
-li{
+.color-item {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 1rem;
+    background-color: rgb(43, 90, 90);
 }
 
 
@@ -136,10 +137,12 @@ li{
 
 .lista-colores{
     display: flex;
+    /* flex: 1; */
+    /* min-width: 0; */
     flex-direction: row;
     justify-content: center;
-    align-items: center;
     gap: 1rem;
     padding: 5rem;
+    align-items: center;
 }
 
