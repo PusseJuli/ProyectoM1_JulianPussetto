@@ -82,19 +82,22 @@ function sincronizarTarjetas(){
         const parrafo = document.createElement("p");
         const botonCopiar = document.createElement("button");
         const botonBloquear = document.createElement("button");
-        
+        const contenedorBotones = document.createElement("div");
+
         lista.classList.add("color-item");
         parrafo.classList.add("codigo-color");
         botonCopiar.classList.add("btn-copiar");
         botonBloquear.classList.add("btn-bloquear");
+        contenedorBotones.classList.add("contenedor-botones");
         
-        lista.textContent = "Codigo 7";
-        botonCopiar.textContent = "Copiar Codigo";
+        
+        botonCopiar.textContent = "📋";
         parrafo.textContent = "Codigo";
-        botonBloquear.textContent = "Bloquear";
+        botonBloquear.textContent = "🔓";
 
-        lista.append(parrafo, botonCopiar,botonBloquear);
+        lista.append(parrafo,contenedorBotones);
         listaColores.appendChild(lista);
+        contenedorBotones.append(botonCopiar,botonBloquear);
     }
 
     function colorearTarjetas(){
