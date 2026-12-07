@@ -26,7 +26,7 @@ function generarRGBA(){
     const numeroAleatorio = Math.floor(Math.random() * 256);
     coloresRGBA.push(numeroAleatorio);
     }
-    coloresRGBA.push(Math.random());
+    coloresRGBA.push(Math.random().toFixed(2));
     
     return ("rgba(" + coloresRGBA.join(",") + ")");
 }
@@ -97,10 +97,27 @@ function sincronizarTarjetas(){
         listaColores.appendChild(lista);
     }
 
+    function colorearTarjetas(){
+        const colorear = generarColores();
+        const tarjetas = document.querySelectorAll(".color-item");
+
+        colorear.forEach((color, indice) => {
+            console.log(color, indice);
+            
+            tarjetas[indice].style.background = color;
+             const codigoColor = tarjetas[indice].querySelector(".codigo-color");
+
+        codigoColor.textContent = color;
+
+
+
+    });
+
+    }
     
 //    crearTarjeta();
    sincronizarTarjetas();
-    
+    colorearTarjetas();
     
     
     
@@ -121,8 +138,9 @@ function sincronizarTarjetas(){
    ==========================================================================================================
    ==========================================================================================================*/
 
-btnGeneracion.addEventListener("click", generarColores);
+// 
 btnGeneracion.addEventListener("click", sincronizarTarjetas);
+btnGeneracion.addEventListener("click" , colorearTarjetas);
 // console.log(codigoColor.length);
 
 
