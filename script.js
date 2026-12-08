@@ -11,7 +11,7 @@ const textoCodigoColor = document.querySelectorAll (".codigo-color");
 const btnCopiar = document.querySelectorAll(".btn-copiar");
 const btnBloquear = document.querySelector(".btn-bloquear");
 
-console.log("cantidad de Listas " + cantColorItem.length);
+// console.log("cantidad de Listas " + cantColorItem.length);
 /* ==========================================================================================================
    ==========================================================================================================
    
@@ -105,23 +105,44 @@ function sincronizarTarjetas(){
         const tarjetas = document.querySelectorAll(".color-item");
 
         colorear.forEach((color, indice) => {
-            console.log(color, indice);
+            // console.log(color, indice);
             
             tarjetas[indice].style.background = color;
              const codigoColor = tarjetas[indice].querySelector(".codigo-color");
 
         codigoColor.textContent = color;
-
-
-
     });
 
     }
+
     
-//    crearTarjeta();
-   sincronizarTarjetas();
     colorearTarjetas();
+
+    btnGeneracion.addEventListener("click", sincronizarTarjetas);
+    btnGeneracion.addEventListener("click" , colorearTarjetas);
     
+    listaColores.addEventListener("click" , (evento) => {
+        // console.log(evento.target);
+        
+        if (evento.target.classList.contains("btn-copiar")){
+            
+            const texto = document.querySelector(".codigo-color").textContent;
+            // console.log(texto);
+            const tarjeta = evento.target.parentElement.parentElement;
+            const textoCopy = tarjeta.querySelector("p").textContent;
+            console.log(textoCopy)
+            navigator.clipboard.writeText(textoCopy);
+        }
+    
+    });
+
+
+
+
+    //crearTarjeta();
+    // sincronizarTarjetas();
+    
+    // copiarCodigo()
     
     
     
@@ -142,8 +163,7 @@ function sincronizarTarjetas(){
    ==========================================================================================================*/
 
 // 
-btnGeneracion.addEventListener("click", sincronizarTarjetas);
-btnGeneracion.addEventListener("click" , colorearTarjetas);
+
 // console.log(codigoColor.length);
 
 
