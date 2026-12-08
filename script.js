@@ -83,34 +83,47 @@ function sincronizarTarjetas(){
         const botonCopiar = document.createElement("button");
         const botonBloquear = document.createElement("button");
         const contenedorBotones = document.createElement("div");
+        const spanFormato = document.createElement ("span");
+        const spanValores = document.createElement ("span")
 
         lista.classList.add("color-item");
         parrafo.classList.add("codigo-color");
         botonCopiar.classList.add("btn-copiar");
         botonBloquear.classList.add("btn-bloquear");
         contenedorBotones.classList.add("contenedor-botones");
+        spanFormato.classList.add ("formato-color");
+        spanValores.classList.add ("valores-color");
         
-        
+        // spanValores.textContent = "ok";
         botonCopiar.textContent = "📋";
-        parrafo.textContent = "Codigo";
         botonBloquear.textContent = "🔓";
 
         lista.append(parrafo,contenedorBotones);
         listaColores.appendChild(lista);
         contenedorBotones.append(botonCopiar,botonBloquear);
+        parrafo.append (spanFormato,spanValores);
     }
 
     function colorearTarjetas(){
         const colorear = generarColores();
         const tarjetas = document.querySelectorAll(".color-item");
-
+        
         colorear.forEach((color, indice) => {
             // console.log(color, indice);
             
             tarjetas[indice].style.background = color;
              const codigoColor = tarjetas[indice].querySelector(".codigo-color");
 
-        codigoColor.textContent = color;
+             const partesColor = color.split("(");
+             console.log(partesColor[0].toUpperCase());
+             
+             const formatoColor = partesColor[0].toUpperCase();
+             const valoresColor = "(" + partesColor[1];
+             console.log(valoresColor);
+             const spanValores = codigoColor.querySelector (".valores-color");
+             spanValores.textContent = valoresColor;
+             const spanFormato = codigoColor.querySelector(".formato-color");
+             spanFormato.textContent = formatoColor;
     });
 
     }
@@ -118,8 +131,8 @@ function sincronizarTarjetas(){
     
     colorearTarjetas();
 
-    btnGeneracion.addEventListener("click", sincronizarTarjetas);
-    btnGeneracion.addEventListener("click" , colorearTarjetas);
+     btnGeneracion.addEventListener("click", sincronizarTarjetas);
+     btnGeneracion.addEventListener("click" , colorearTarjetas);
     
     listaColores.addEventListener("click" , (evento) => {
         // console.log(evento.target);
@@ -130,7 +143,7 @@ function sincronizarTarjetas(){
             // console.log(texto);
             const tarjeta = evento.target.parentElement.parentElement;
             const textoCopy = tarjeta.querySelector("p").textContent;
-            console.log(textoCopy);
+            // console.log(textoCopy);
             navigator.clipboard.writeText(textoCopy);
             evento.target.textContent = "✅"
 
