@@ -130,41 +130,23 @@ function sincronizarTarjetas(){
             // console.log(texto);
             const tarjeta = evento.target.parentElement.parentElement;
             const textoCopy = tarjeta.querySelector("p").textContent;
-            console.log(textoCopy)
+            console.log(textoCopy);
             navigator.clipboard.writeText(textoCopy);
+            evento.target.textContent = "✅"
+
+            setTimeout(() => {
+            evento.target.textContent = "📋";
+            }, 1000);
         }
-    
+        
     });
 
 
 
 
-    //crearTarjeta();
-    // sincronizarTarjetas();
-    
-    // copiarCodigo()
-    
-    
-    
-    
-    
-    
-// console.log(contadorPaletas.length);
-    
-// generarColores();
-// sincronizarTarjetas();
 
-/* ==========================================================================================================
-   ==========================================================================================================
-   
-    EVENTOS
-    
-   ==========================================================================================================
-   ==========================================================================================================*/
 
-// 
-
-// console.log(codigoColor.length);
+ 
 
 
 
