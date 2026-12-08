@@ -110,7 +110,8 @@ function sincronizarTarjetas(){
         
         colorear.forEach((color, indice) => {
             // console.log(color, indice);
-            
+            if(!tarjetas[indice].classList.contains("bloqueada")){
+
             tarjetas[indice].style.background = color;
              const codigoColor = tarjetas[indice].querySelector(".codigo-color");
 
@@ -124,6 +125,7 @@ function sincronizarTarjetas(){
              spanValores.textContent = valoresColor;
              const spanFormato = codigoColor.querySelector(".formato-color");
              spanFormato.textContent = formatoColor;
+            }
     });
 
     }
@@ -151,8 +153,31 @@ function sincronizarTarjetas(){
             evento.target.textContent = "📋";
             }, 1000);
         }
-        
+
+
+        if (evento.target.classList.contains("btn-bloquear")){
+
+            tarjeta = evento.target.parentElement.parentElement;
+            
+            if (evento.target.textContent === "🔓"){
+
+                evento.target.textContent = "🔒"
+                tarjeta.classList.add("bloqueada");
+                // tarjeta.
+
+            }
+            else {
+                evento.target.textContent = "🔓";
+                tarjeta.classList.remove("bloqueada");
+
+            }
+        } 
+
+    
+            
     });
+
+       
 
 
 
