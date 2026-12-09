@@ -2,6 +2,25 @@
 
 **Proyecto Integrador – Módulo 1 | Full Stack + IA – Henry**
 
+DEMO: https://pussejuli.github.io/ProyectoM1_JulianPussetto/
+
+---
+
+## Índice
+- [Índice](#índice)
+- [Descripción](#descripción)
+- [Funcionalidades](#funcionalidades)
+- [Tecnologías](#tecnologías)
+- [Estructura del proyecto](#estructura-del-proyecto)
+- [Cómo utilizar ColorLab](#cómo-utilizar-colorlab)
+- [Cómo ejecutar ColorLab localmente](#cómo-ejecutar-colorlab-localmente)
+- [Despliegue](#despliegue)
+- [Decisiones técnicas](#decisiones-técnicas)
+- [Accesibilidad](#accesibilidad)
+- [Uso de inteligencia artificial](#uso-de-inteligencia-artificial)
+- [Mejoras futuras](#mejoras-futuras)
+- [Autor](#autor)
+
 ## Descripción
 
 ColorLab es una aplicación web estática e interactiva que permite generar paletas de colores aleatorias con un solo clic.
@@ -10,7 +29,7 @@ El proyecto responde a las necesidades de Colorfly Studio, una agencia de brandi
 
 La aplicación fue desarrollada utilizando HTML, CSS y JavaScript puro, sin frameworks ni dependencias externas de programación.
 
-Su desarrollo tiene como objetivo aplicar los conocimientos adquiridos durante el Módulo 1, haciendo especial énfasis en la lógica de programación, la manipulación del DOM, el manejo de eventos, la organización del código y el control de versiones.
+[Regresar a Índice](#índice)
 
 ---
 
@@ -27,6 +46,8 @@ Su desarrollo tiene como objetivo aplicar los conocimientos adquiridos durante e
 - Indicador visual de tarjetas bloqueadas.
 - Conservación de colores bloqueados durante la generación de nuevas paletas, mientras sus tarjetas permanezcan en la interfaz.
 
+[Regresar a Índice](#índice)
+
 ---
 
 ## Tecnologías
@@ -39,34 +60,9 @@ Su desarrollo tiene como objetivo aplicar los conocimientos adquiridos durante e
 - **Git:** control de versiones durante el desarrollo.
 - **GitHub:** alojamiento del repositorio.
 
+[Regresar a Índice](#índice)
+
 ---
-
-
-
-### DECISIONES TECNICAS:
-Documentación de la decisión técnica:
-- Decisión: iniciar ColorLab con una paleta de seis colores.
-- Justificación: mostrar una paleta desde el primer momento, sin que el usuario tenga que interactuar con los controles.
-. Uso del Join.
-
-Generación de colores HSL
-
--Se decidió generar los componentes HSL directamente, sin realizar conversiones desde otros modelos de color.
--Se genera el tono de manera independiente, utilizando un rango de 0 a 359 grados para evitar la duplicación del tono correspondiente a 360 grados.
--Se utiliza un ciclo for de dos iteraciones para generar la saturación y la luminosidad, debido a que ambos componentes comparten el mismo rango de valores.
--Se incorporan los símbolos de porcentaje mediante concatenación antes de almacenar los componentes en el array.
--Se utiliza el método .join() para construir una cadena compatible con CSS.
--Ambas funciones generadoras devuelven directamente un string, facilitando su posterior utilización en la manipulación del DOM.
-
-Generación de colores RGBA
-
--Se decidió generar los cuatro componentes RGBA de manera aleatoria utilizando Math.random().
--Se utiliza un ciclo for de tres iteraciones para generar los componentes Red, Green y Blue, debido a que comparten el mismo rango de valores enteros entre 0 y 255.
--Se utiliza Math.floor() para obtener valores enteros en los componentes RGB.
--Se genera el componente Alpha de manera independiente, debido a que utiliza un rango decimal desde 0 inclusive hasta 1 exclusive.
--Se utiliza un array local para almacenar los cuatro componentes, garantizando que cada ejecución genere un nuevo conjunto de valores.
--Se utiliza el método .join() combinado con la concatenación de strings para construir una cadena compatible con CSS.
--La función devuelve directamente el color en formato RGBA mediante return, facilitando su posterior utilización en la manipulación del DOM.
 
 ## Estructura del proyecto
 
@@ -85,6 +81,11 @@ ProyectoM1_JulianPusetto/
 └── README.md
 ```
 
+[Regresar a Índice](#índice)
+
+---
+
+
 ### Organización de archivos
 
 - **index.html:** estructura semántica de la aplicación.
@@ -92,9 +93,10 @@ ProyectoM1_JulianPusetto/
 - **script.js:** lógica de programación, generación de colores, manipulación del DOM y manejo de eventos.
 - **README.md:** documentación general del proyecto.
 - **docs/mejoras.md:** limitaciones actuales y propuestas de mejoras futuras.
-- **docs/uso-ia.md:** documentación del uso de inteligencia artificial durante el desarrollo.
 - **docs/capturas-ia/:** evidencias de las consultas y respuestas obtenidas mediante IA.
 - **docs/capturas-app/:** evidencias visuales del funcionamiento de la aplicación.
+
+[Regresar a Índice](#índice)
 
 ---
 
@@ -110,6 +112,8 @@ ProyectoM1_JulianPusetto/
 Las tarjetas bloqueadas se identifican mediante un borde de color diferente y un candado cerrado.
 
 Al presionar el botón de copiado, el icono cambia temporalmente a una marca de verificación como feedback visual de la acción.
+
+[Regresar a Índice](#índice)
 
 ---
 
@@ -137,7 +141,11 @@ Se recomienda utilizar Live Server para trabajar en un entorno de desarrollo loc
 
 La aplicación no requiere instalación de dependencias, frameworks, bases de datos ni configuración adicional.
 
+[Regresar a Índice](#índice)
+
 ---
+
+
 
 ## Despliegue
 
@@ -157,6 +165,8 @@ Una vez finalizado el despliegue, GitHub Pages proporcionará una URL pública p
 
 No se requiere ningún proceso de compilación, ya que el navegador interpreta directamente los archivos HTML, CSS y JavaScript.
 
+[Regresar a Índice](#índice)
+
 ---
 ## Decisiones técnicas
 
@@ -174,11 +184,11 @@ Esta separación facilita la lectura, el mantenimiento y la modificación del c�
 
 Se desarrollaron dos funciones auxiliares independientes:
 
-- `generarRGBA()`: genera tres valores enteros entre 0 y 255,
+-  `generarRGBA()`: genera tres valores enteros entre 0 y 255,
   correspondientes al rojo, verde y azul, y un valor de
   transparencia entre 0 y 1 con dos decimales.
 
-- `generarHSL()`: genera un tono entre 0 y 359 grados,
+-  `generarHSL()`: genera un tono entre 0 y 359 grados,
   una saturación entre 0 y 100 % y una luminosidad
   entre 0 y 100 %.
 
@@ -216,11 +226,11 @@ estáticas del HTML.
 
 Para construir cada tarjeta se utilizaron:
 
-- `createElement()`: creación de elementos HTML.
-- `classList.add()`: asignación de clases CSS.
-- `append()` y `appendChild()`: incorporación de elementos al DOM.
-- `textContent`: asignación de contenido textual.
-- `setAttribute()`: incorporación de atributos de accesibilidad.
+-  `createElement()`: creación de elementos HTML.
+-  `classList.add()`: asignación de clases CSS.
+-  `append()` y `appendChild()`: incorporación de elementos al DOM.
+-  `textContent`: asignación de contenido textual.
+-  `setAttribute()`: incorporación de atributos de accesibilidad.
 
 Se decidió no utilizar `innerHTML`, priorizando la creación
 y manipulación directa de elementos mediante los métodos
@@ -236,9 +246,9 @@ tarjetas existentes con la cantidad seleccionada por el usuario.
 
 Se utilizan dos ciclos `while`:
 
-- El primero crea tarjetas cuando la cantidad actual es menor
+-  El primero crea tarjetas cuando la cantidad actual es menor
   que la cantidad seleccionada.
-- El segundo elimina las últimas tarjetas cuando la cantidad
+-  El segundo elimina las últimas tarjetas cuando la cantidad
   actual es mayor que la cantidad seleccionada.
 
 Se decidió conservar las tarjetas existentes en lugar de
@@ -324,9 +334,9 @@ El estado de bloqueo se representa mediante la clase
 
 Se utilizan los métodos:
 
-- `classList.add()`: bloquear una tarjeta.
-- `classList.remove()`: desbloquear una tarjeta.
-- `classList.contains()`: comprobar su estado.
+-  `classList.add()`: bloquear una tarjeta.
+-  `classList.remove()`: desbloquear una tarjeta.
+-  `classList.contains()`: comprobar su estado.
 
 Además, se modifica el icono del candado y el color
 del borde para identificar visualmente las tarjetas
@@ -370,6 +380,8 @@ Esta metodología permite conservar un historial del
 proceso de desarrollo e identificar los cambios
 realizados en cada etapa.
 
+[Regresar a Índice](#índice)
+
 ---
 
 ## Accesibilidad
@@ -393,6 +405,8 @@ para mejorar la accesibilidad y la experiencia del usuario:
 Estas decisiones buscan mejorar la legibilidad, facilitar
 la interacción y proporcionar información visual sobre
 las acciones realizadas por el usuario.
+
+[Regresar a Índice](#índice)
 
 ---
 
@@ -444,10 +458,11 @@ El objetivo principal fue utilizar la IA como herramienta
 de aprendizaje, evitando limitar su participación a la
 generación automática de soluciones.
 
-La documentación detallada, los prompts y las evidencias
-del proceso se encuentran en:
+La capturas de las evidencias del proceso se encuentran en:
 
-[Documentación del uso de IA](docs/uso-ia.md)
+[Documentación del uso de IA](./docs/capturas-ia/)
+
+[Regresar a Índice](#índice)
 
 ---
 ## Mejoras futuras
@@ -475,7 +490,7 @@ Proyecto Integrador y consolidar los conocimientos
 adquiridos durante el Módulo 1 antes de incorporar
 nuevas funcionalidades.
 
-[Consultar documentación de mejoras futuras](docs/mejoras.md)
+[Regresar a Índice](#índice)
 
 ---
 
@@ -488,5 +503,7 @@ Estudiante de Full Stack + IA – Henry.
 Proyecto Integrador del Módulo 1.
 
 Desarrollado en diciembre de 2026.
+
+[Regresar a Índice](#índice)
 
 ---
