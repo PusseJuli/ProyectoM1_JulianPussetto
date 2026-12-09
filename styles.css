@@ -6,212 +6,207 @@ HOJA DE ESTILOS PRINCIPAL
 /*============================================
 RESET STYLES
 ============================================ */
-*{
-    box-sizing: border-box;
-    padding: 0;
-    margin: 0;
-    
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
 }
 
 body {
-    
-    background: linear-gradient( 135deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%);
-    min-height: 100vh;
-    font-family: "Montserrat", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%);
+  min-height: 100vh;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }
-
 
 /* ==================================================== HEADER ====================================================*/
 /* ==================================================== HEADER ====================================================*/
 /* ==================================================== HEADER ====================================================*/
 
 header {
-    display: flex;
-    flex-direction: row;
-    justify-content: start;
-    align-items: center;
-    gap: 1rem;
-    padding: 1rem;
-    
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
 }
 
-h1{ /*====== COLORLAB ======*/
-    
-    background: linear-gradient(90deg,rgba(155, 42, 42, 1) 0%, rgba(0, 0, 0, 1) 50%, rgba(77, 40, 40, 1) 100%);
-    background-clip: text;
-    color: transparent; 
-    font-family: "Inter", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 900;
-    font-style: normal; 
+h1 {
+  /*====== COLORLAB ======*/
+
+  background: linear-gradient(
+    90deg,
+    rgba(155, 42, 42, 1) 0%,
+    rgba(0, 0, 0, 1) 50%,
+    rgba(77, 40, 40, 1) 100%
+  );
+  background-clip: text;
+  color: transparent;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
 }
 
-.separador-h1{ /*====== LINEA SEPARADORA | ======*/
-    width: 3px;
-    height: 30px;
-    background-color:  black;
+.separador-h1 {
+  /*====== LINEA SEPARADORA | ======*/
+  width: 3px;
+  height: 30px;
+  background-color: black;
 }
 
-.sub-titulo { /*====== FRASE SUB-TITULO ======*/
-    
-    font-weight: 500;
-    font-style:italic;
-    color: grey;
+.sub-titulo {
+  /*====== FRASE SUB-TITULO ======*/
+
+  font-weight: 500;
+  font-style: italic;
+  color: grey;
 }
 
 /*==================================================== MAIN ====================================================*/
 /*==================================================== MAIN ====================================================*/
 /*==================================================== MAIN ====================================================*/
 
-.contenedor{
-    padding: 1rem;   
+.contenedor {
+  padding: 1rem;
 }
 /*===== SECTION: ES CONTENEDOR DE LOS CONTROLES Y EL BOTON =====*/
 /*===== SECTION: ES CONTENEDOR DE LOS CONTROLES Y EL BOTON =====*/
-.cont-controles{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 1rem;
+.cont-controles {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
 }
 
 /*===== DIV:Contiene los contenedores de Select y labels =====*/
 /*===== DIV:Contiene los contenedores de Select y labels =====*/
-.controles{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 5.5rem;
-    width: 100%;
-    padding: 1rem;
-    border: 1px solid black ;
-    border-radius: 10px;
-    background-color: aliceblue;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 30%);
-    margin-bottom:2rem;
-
+.controles {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5.5rem;
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: aliceblue;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 30%);
+  margin-bottom: 2rem;
 }
 
 /*===== DIV 2:CONTIENE LAS LABELS Y LOS SELECTS =====*/
 /*===== DIV 2:CONTIENE LAS LABELS Y LOS SELECTS =====*/
-.sub-controles{
-    display: flex;
-    flex-direction: row;
-    gap: 1rem;
+.sub-controles {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
 }
 
 select {
-    padding: 0 1.5rem 0 1.5rem;
-    border: 2px solid gray;
-    border-radius: 15px;
-    text-align: center;
-    background-color: white;
-    /* font-family: "BBH Bogle", sans-serif;*/
-    font-style: italic;
-
-
+  padding: 0 1.5rem 0 1.5rem;
+  border: 2px solid gray;
+  border-radius: 15px;
+  text-align: center;
+  background-color: white;
+  /* font-family: "BBH Bogle", sans-serif;*/
+  font-style: italic;
 }
 
 /*===== BOTON GENERAR PALETA =====*/
 /*===== BOTON GENERAR PALETA =====*/
 
-.btn-generar{
-    text-align: center;
-    padding: 0.5rem;
-    border-radius: 20px;
-    background-color: #f2f2f2;
-    cursor: pointer;
-    
+.btn-generar {
+  text-align: center;
+  padding: 0.5rem;
+  border-radius: 20px;
+  background-color: #f2f2f2;
+  cursor: pointer;
 }
 
 .color-item {
-    display: flex;
-    flex-direction: column;
-    justify-content: end;
-    align-items: center;
-    padding-bottom:1rem;
-    gap: 0.3rem;
-    flex-shrink: 0;
-    border: 1px solid rgb(155, 146, 146) ;
-    border-radius: 15px;
-    box-shadow: 0 3px 3px rgba(0, 0, 0, 30%);
-    flex: 1;
-    min-width: 0;
-    max-width: 160px;
-    height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  padding-bottom: 1rem;
+  gap: 0.3rem;
+  flex-shrink: 0;
+  border: 1px solid rgb(155, 146, 146);
+  border-radius: 15px;
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 30%);
+  flex: 1;
+  min-width: 0;
+  max-width: 160px;
+  height: 250px;
 }
 
 .color-item.bloqueada {
-    border: 1px solid rgb(194, 9, 9) ;
+  border: 1px solid rgb(194, 9, 9);
 }
 
-.lista-colores{
-    display: flex;
-    flex: 1 1 120px;
-    min-width: 0;
-    flex-direction: row; 
-    justify-content: center; 
-    gap: 0.3rem;
-    padding: 2rem 1rem 2rem 1rem;
-    align-items: center;
-    
-    
-    
+.lista-colores {
+  display: flex;
+  flex: 1 1 120px;
+  min-width: 0;
+  flex-direction: row;
+  justify-content: center;
+  gap: 0.3rem;
+  padding: 2rem 1rem 2rem 1rem;
+  align-items: center;
 }
 
 .codigo-color {
-    width: 95%;
-    overflow-wrap: anywhere;
-    text-align: center;
-    font-size: 15px;
-    background-color: #cbd5e1;
-    border: 0.5px black solid;
-    border-radius: 10px;
-    
-    
-    
-} 
-
-.btn-bloquear, .btn-copiar {
-    width: 2rem;
-    height: 2rem;
-    background-color: #f2f2f2;
-    border: 1px solid black;
-    border-radius: 40%;
-    font-size: 20px;
-    cursor: pointer;
-    
+  width: 95%;
+  overflow-wrap: anywhere;
+  text-align: center;
+  font-size: 15px;
+  background-color: #cbd5e1;
+  border: 0.5px black solid;
+  border-radius: 10px;
 }
 
-.contenedor-botones{
-    display: flex;
-    gap: 1rem;
+.btn-bloquear,
+.btn-copiar {
+  width: 2rem;
+  height: 2rem;
+  background-color: #f2f2f2;
+  border: 1px solid black;
+  border-radius: 40%;
+  font-size: 20px;
+  cursor: pointer;
 }
 
-.paleta-colores{
-    border: 1px solid black ;
-    border-radius: 10px;
-    background-color: aliceblue;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 30%);
+.contenedor-botones {
+  display: flex;
+  gap: 1rem;
 }
 
-.nombre-studio{
-    font-size: 0.8rem;
-    padding: 0;
-    margin: 0;
-    justify-content: left;
+.paleta-colores {
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: aliceblue;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 30%);
 }
 
-.formato-color{
+.nombre-studio {
+  font-size: 0.8rem;
+  padding: 0;
+  margin: 0;
+  justify-content: left;
+}
 
-    display: block;
-    font-weight: 600;
-    padding-bottom: 0.3rem;
-    
+.formato-color {
+  display: block;
+  font-weight: 600;
+  padding-bottom: 0.3rem;
+}
 
-
+@media (max-width: 768px) {
+  body {
+    background-color: red;
+  }
 }
