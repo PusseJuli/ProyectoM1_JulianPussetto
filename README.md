@@ -2,14 +2,14 @@
 
 **Proyecto Integrador – Módulo 1 | Full Stack + IA – Henry**
 
-DEMO: https://pussejuli.github.io/ProyectoM1_JulianPussetto/
+**Demo:** [Abrir ColorLab](https://pussejuli.github.io/ProyectoM1_JulianPussetto/)
 
 ---
 
 ## Índice
-- [Índice](#índice)
 - [Descripción](#descripción)
 - [Funcionalidades](#funcionalidades)
+- [Demostraciones de funcionamiento](#demostraciones-de-funcionamiento)
 - [Tecnologías](#tecnologías)
 - [Estructura del proyecto](#estructura-del-proyecto)
 - [Cómo utilizar ColorLab](#cómo-utilizar-colorlab)
@@ -27,7 +27,7 @@ ColorLab es una aplicación web estática e interactiva que permite generar pale
 
 El proyecto responde a las necesidades de Colorfly Studio, una agencia de branding ficticia que busca optimizar su flujo creativo mediante una herramienta sencilla e intuitiva para generar propuestas visuales.
 
-La aplicación fue desarrollada utilizando HTML, CSS y JavaScript puro, sin frameworks ni dependencias externas de programación.
+La aplicación fue desarrollada utilizando HTML, CSS y JavaScript puro, sin frameworks ni dependencias externas de programación. La interfaz se adapta a computadoras, tablets y celulares.
 
 [Regresar a Índice](#índice)
 
@@ -43,8 +43,19 @@ La aplicación fue desarrollada utilizando HTML, CSS y JavaScript puro, sin fram
 - Copiado de códigos al portapapeles.
 - Feedback visual temporal al accionar el botón de copiado.
 - Bloqueo y desbloqueo individual de colores.
-- Indicador visual de tarjetas bloqueadas.
+- Indicador visual de tarjetas bloqueadas mediante elevación y cambio de fondo del botón de bloqueo.
+- Diseño responsive para tablets y celulares.
+- Transiciones suaves de colores y microinteracciones en los botones.
+- Animación del título al pasar el cursor.
 - Conservación de colores bloqueados durante la generación de nuevas paletas, mientras sus tarjetas permanezcan en la interfaz.
+
+[Regresar a Índice](#índice)
+
+---
+
+## Demostraciones de funcionamiento
+
+Se incorporaron tres videos del flujo de la aplicación: escritorio (PC), tablet y celular. Las evidencias se encuentran en la carpeta [docs/capturas-app/](./docs/capturas-app/).
 
 [Regresar a Índice](#índice)
 
@@ -53,12 +64,13 @@ La aplicación fue desarrollada utilizando HTML, CSS y JavaScript puro, sin fram
 ## Tecnologías
 
 - **HTML5:** estructura y semántica de la aplicación.
-- **CSS3:** diseño visual, Flexbox y organización de la interfaz.
+- **CSS3:** diseño visual, Flexbox, Media Queries, transiciones y animaciones.
 - **JavaScript Vanilla:** lógica, funciones, arrays, estructuras de control y eventos.
 - **DOM:** creación, modificación y eliminación dinámica de elementos HTML.
 - **Clipboard API:** copiado de códigos de color al portapapeles.
 - **Git:** control de versiones durante el desarrollo.
 - **GitHub:** alojamiento del repositorio.
+- **GitHub Pages:** publicación de la aplicación web estática.
 
 [Regresar a Índice](#índice)
 
@@ -67,16 +79,15 @@ La aplicación fue desarrollada utilizando HTML, CSS y JavaScript puro, sin fram
 ## Estructura del proyecto
 
 ```text
-ProyectoM1_JulianPusetto/
+ProyectoM1_JulianPussetto/
 │
 ├── docs/
-│   ├── capturas-ia/
-│   └── capturas-app/
-│
+│   ├── capturas-app/    # Tres videos: PC, tablet y celular
+│   └── capturas-ia/     # Evidencias de consultas y respuestas de IA
 ├── index.html
-├── styles.css
+├── README.md
 ├── script.js
-└── README.md
+└── styles.css
 ```
 
 [Regresar a Índice](#índice)
@@ -90,9 +101,8 @@ ProyectoM1_JulianPusetto/
 - **styles.css:** estilos, diseño visual y distribución de los elementos.
 - **script.js:** lógica de programación, generación de colores, manipulación del DOM y manejo de eventos.
 - **README.md:** documentación general del proyecto.
-- **docs/mejoras.md:** limitaciones actuales y propuestas de mejoras futuras.
 - **docs/capturas-ia/:** evidencias de las consultas y respuestas obtenidas mediante IA.
-- **docs/capturas-app/:** evidencias visuales del funcionamiento de la aplicación.
+- **docs/capturas-app/:** videos del funcionamiento de la aplicación en PC, tablet y celular.
 
 [Regresar a Índice](#índice)
 
@@ -107,9 +117,9 @@ ProyectoM1_JulianPusetto/
 5. Utilizar el candado abierto (🔓) para bloquear un color y conservarlo durante la generación de una nueva paleta.
 6. Presionar nuevamente el candado cerrado (🔒) para desbloquear el color.
 
-Las tarjetas bloqueadas se identifican mediante un borde de color diferente y un candado cerrado.
+Las tarjetas bloqueadas se identifican mediante una elevación de 8 px, un fondo oscuro en el botón de bloqueo y un candado cerrado.
 
-Al presionar el botón de copiado, el icono cambia temporalmente a una marca de verificación como feedback visual de la acción.
+Al presionar el botón de copiado, el icono cambia temporalmente a una marca de verificación como feedback visual de la acción, acompañado de un fondo verde suave y un aumento temporal del tamaño del botón.
 
 [Regresar a Índice](#índice)
 
@@ -128,7 +138,7 @@ Al presionar el botón de copiado, el icono cambia temporalmente a una marca de 
 1. Clonar el repositorio:
 
    ```bash
-   git clone https://pussejuli.github.io/ProyectoM1_JulianPussetto/
+   git clone https://github.com/PusseJuli/ProyectoM1_JulianPussetto
    ```
 
 2. Abrir la carpeta del proyecto en Visual Studio Code.
@@ -147,7 +157,9 @@ La aplicación no requiere instalación de dependencias, frameworks, bases de da
 
 ## Despliegue
 
-ColorLab puede publicarse mediante GitHub Pages, ya que se trata de una aplicación web estática.
+ColorLab está publicado mediante GitHub Pages.
+
+**Demo:** [Acceder a ColorLab](https://pussejuli.github.io/ProyectoM1_JulianPussetto/)
 
 ### Pasos para realizar el despliegue
 
@@ -319,7 +331,8 @@ después de un segundo.
 
 Se eligió este mecanismo por su simplicidad y porque
 permite ofrecer feedback sin incorporar elementos
-adicionales a la interfaz.
+adicionales a la interfaz. Se complementó con la clase `copiado`,
+que modifica temporalmente el fondo y la escala del botón.
 
 Actualmente, el indicador visual responde a la acción
 del usuario, pero no verifica de manera asíncrona
@@ -336,9 +349,10 @@ Se utilizan los métodos:
 -  `classList.remove()`: desbloquear una tarjeta.
 -  `classList.contains()`: comprobar su estado.
 
-Además, se modifica el icono del candado y el color
-del borde para identificar visualmente las tarjetas
-bloqueadas.
+Además, se modifica el icono del candado, se oscurece el fondo
+del botón de bloqueo y se eleva la tarjeta mediante
+`transform: translateY(-8px)`. Se descartó el borde rojo porque
+podía confundirse con el propio color generado.
 
 Se eligió trabajar con clases CSS porque permiten
 representar el estado de cada tarjeta y modificar
@@ -378,6 +392,46 @@ Esta metodología permite conservar un historial del
 proceso de desarrollo e identificar los cambios
 realizados en cada etapa.
 
+### 13. Rediseño de la interfaz visual
+
+Se utilizaron fondos neutros, bordes redondeados, sombras suaves y
+una jerarquía visual consistente para destacar las paletas de colores.
+Se utilizaron las tipografías Montserrat e Inter y se incorporó un
+enlace al perfil de GitHub del autor en el footer.
+
+### 14. Animaciones y microinteracciones
+
+Se incorporaron transiciones mediante `transition` y funciones de
+aceleración como `ease` para suavizar los cambios de color y los
+estados de los botones. Se utilizaron `transform`, `scale()` y
+`translateY()` para representar cambios visuales sin modificar
+la distribución de los demás elementos.
+
+El título cuenta con una animación mediante `@keyframes` y `:hover`.
+Se priorizaron efectos discretos para no quitar protagonismo a los colores.
+
+### 15. Diseño responsive
+
+Se utilizaron dos Media Queries: `max-width: 768px` para tablets y
+`max-width: 480px` para celulares.
+
+- En tablets se redujo la separación de los controles y se permitió
+  su distribución en varias filas mediante `flex-wrap`.
+- En celulares se adaptaron el encabezado y los controles mediante
+  `flex-direction: column`, y el separador pasó a ser horizontal.
+- Las tarjetas se distribuyen en varias filas mediante `flex-wrap`,
+  con un ancho mínimo de 140 px en tablets y 100 px en celulares.
+- Se corrigió el desbordamiento horizontal de los controles al reducir
+  el ancho de la ventana.
+
+Se ubicó la Media Query de 768 px antes de la de 480 px para respetar
+la cascada de CSS y permitir que los estilos de celulares sobrescriban
+los de tablets cuando ambas condiciones se cumplen.
+
+La adaptación se realizó mediante CSS, sin modificar la lógica de
+JavaScript. Se utilizó el modo de dispositivos del navegador y el
+redimensionamiento manual de la ventana para revisar el diseño.
+
 [Regresar a Índice](#índice)
 
 ---
@@ -397,7 +451,8 @@ para mejorar la accesibilidad y la experiencia del usuario:
   códigos, independientemente del color generado.
 - Separación visual del formato y los valores de cada código.
 - Identificación de tarjetas bloqueadas mediante un cambio
-  de icono y de borde.
+  de icono, fondo del botón y elevación de la tarjeta.
+- Adaptación de la distribución y legibilidad a diferentes tamaños de pantalla.
 - Feedback visual temporal al accionar el botón de copiado.
 
 Estas decisiones buscan mejorar la legibilidad, facilitar
@@ -440,6 +495,8 @@ La inteligencia artificial se utilizó principalmente para:
 - Proponer alternativas de implementación.
 - Revisar la estructura y legibilidad del código.
 - Resolver consultas relacionadas con HTML y CSS.
+- Comprender transiciones, transformaciones, Flexbox y Media Queries.
+- Identificar problemas de cascada y desbordamiento horizontal.
 - Mejorar la accesibilidad y la interfaz visual.
 - Sugerir mensajes descriptivos para los commits.
 - Asistir en la elaboración de la documentación.
@@ -456,7 +513,7 @@ El objetivo principal fue utilizar la IA como herramienta
 de aprendizaje, evitando limitar su participación a la
 generación automática de soluciones.
 
-La capturas de las evidencias del proceso se encuentran en:
+Las capturas de las evidencias del proceso se encuentran en:
 
 [Documentación del uso de IA](./docs/capturas-ia/)
 
@@ -468,8 +525,6 @@ La capturas de las evidencias del proceso se encuentran en:
 Durante el desarrollo se identificaron posibles mejoras
 para futuras versiones de ColorLab:
 
-- Incorporar un diseño responsive para dispositivos móviles
-  y tablets.
 - Implementar el almacenamiento de paletas mediante
   `localStorage`.
 - Incorporar un historial de paletas guardadas.
@@ -480,7 +535,6 @@ para futuras versiones de ColorLab:
   los colores bloqueados.
 - Verificar el resultado de la operación de copiado
   antes de mostrar el feedback visual.
-- Incorporar animaciones y transiciones sutiles.
 - Ampliar las medidas de accesibilidad.
 
 Se decidió priorizar los requisitos obligatorios del
@@ -501,6 +555,8 @@ Estudiante de Full Stack + IA – Henry.
 Proyecto Integrador del Módulo 1.
 
 Desarrollado en diciembre de 2026.
+
+[Perfil de GitHub](https://github.com/PusseJuli)
 
 [Regresar a Índice](#índice)
 
