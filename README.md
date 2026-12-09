@@ -70,8 +70,6 @@ La aplicación fue desarrollada utilizando HTML, CSS y JavaScript puro, sin fram
 ProyectoM1_JulianPusetto/
 │
 ├── docs/
-│   ├── mejoras.md
-│   ├── uso-ia.md
 │   ├── capturas-ia/
 │   └── capturas-app/
 │

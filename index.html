@@ -1,11 +1,15 @@
 <!doctype html>
 <html lang="es">
   <head>
+    <!-- Configuración general del documento -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>COLORLAB - by ColorflyStudio</title>
+
+    <!-- Vinculación con la hoja de estilos CSS -->
     <link rel="stylesheet" href="./styles.css" />
 
+    <!-- Importación de tipografías desde Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet"/>
@@ -13,18 +17,22 @@
   </head>
 
   <body>
-    
+
+    <!-- Identidad visual y presentación de ColorLab -->
     <header>
       <h1>COLORLAB</h1>
       <p class="nombre-studio">by Colorfly Studio</p>
       <div class="separador-h1"></div>
-      <p class="sub-titulo">Una manera diferente de elegir tu color</p>
+      <p class="sub-titulo">El color como punto de partida.</p>
     </header>
 
     <main class="contenedor">
-      <section class="cont-controles">
-        <!-- ===Selector Cantidad Color=== -->
+
+      <!-- Panel de configuración y generación de la paleta -->
+      <section class="panel-controles">
         <div class="controles">
+
+          <!-- Selector de cantidad de colores -->
           <div class="sub-controles">
             <label for="select-cantidad">Selecciona Cantidad de Colores:</label>
             <select id="select-cantidad">
@@ -34,7 +42,7 @@
             </select>
           </div>
 
-          <!-- ===Selector Formato Color=== -->
+          <!-- Selector de formato de color -->
           <div class="sub-controles">
             <label for="select-formato">Selecciona Formato:</label>
             <select id="select-formato">
@@ -43,24 +51,35 @@
             </select>
           </div>
 
-          <button class="btn-generar" aria-label="Generar Paleta">
-            GENERAR PALETA
-          </button>
+          <!-- Botón principal de generación -->
+          <button class="btn-generar" aria-label="Generar Paleta">GENERAR PALETA</button>
         </div>
       </section>
 
+      <!-- Contenedor de la paleta de colores -->
       <section class="paleta-colores">
+
+        <!-- Lista vacía: las tarjetas se crean dinámicamente mediante JavaScript -->
         <ul class="lista-colores"></ul>
+
       </section>
     </main>
 
+
+    <!-- Información del proyecto académico -->
     <footer>
-      <p>Paleta de colores</p>
-      <p>Proyecto Integrador n°1 -- FULL STACK HENRY</p>
+      <p>Paleta de colores - PROYECTO INTEGRADOR N°1</p>
+      <a href="https://github.com/PusseJuli" target="_blank" rel="noopener noreferrer">Desarrollado por Julián Pussetto</a>
       <p>© 2026 - Todos los derechos reservados</p>
     </footer>
 
-    <script src="./script.js"></script>
-  </body>
 
+    <!-- ============================================
+         4. VINCULACIÓN CON JAVASCRIPT
+         ============================================ -->
+
+    <!-- El script se carga después de los elementos HTML -->
+    <script src="./script.js"></script>
+
+  </body>
 </html>
